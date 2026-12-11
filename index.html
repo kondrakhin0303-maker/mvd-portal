@@ -123,6 +123,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .emb svg{width:110px;height:128px}
 .emb figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 .emb figcaption b{color:var(--gold2)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:900px){.info{grid-template-columns:1fr}}
+.info .panel h3{display:flex;align-items:center;gap:8px}
+.info .panel ul{margin:0}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:600;color:var(--gold2)}
+.faq p{margin:10px 0 0;color:#cfd9e6}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 16px 46px;border-left:1px dashed var(--line);margin-left:14px}
+.steps li:last-child{border-left:0;padding-bottom:0}
+.steps li:before{content:counter(s);position:absolute;left:-14px;top:-2px;width:28px;height:28px;border-radius:50%;background:linear-gradient(180deg,#2a6b47,#1f4d33);border:1px solid #2f7a51;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff}
+.steps b{color:var(--gold2)}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
 .gallery figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .gallery img{display:block;width:100%;height:190px;object-fit:cover;filter:saturate(.9)}
@@ -160,7 +172,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></header>
 
 <nav><div class="wrap">
-<a href="#binds">Бинды</a><a href="#norms">Нормы</a><a href="#exam">Экзамен</a><a href="#video">Видео</a><a href="#emblems">Символика</a><a href="#photos">Фото</a><a href="#omon">ОМОН</a><a href="#game">Игра</a><a href="#docs">Документы</a>
+<a href="#binds">Бинды</a><a href="#norms">Нормы</a><a href="#exam">Экзамен</a><a href="#video">Видео</a><a href="#emblems">Символика</a><a href="#photos">Фото</a><a href="#omon">ОМОН</a><a href="#game">Игра</a><a href="#about">Подразделения</a><a href="#laws">Правовая база</a><a href="#service">Служба</a><a href="#faq">FAQ</a><a href="#docs">Документы</a>
 </div></nav>
 
 <section id="binds"><div class="wrap">
@@ -257,6 +269,110 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <figure><img src="files/game/bind_open.png" alt="Выбор бинда"><figcaption><b>Выбор бинда.</b> Долгое нажатие открывает текст — можно править.</figcaption></figure>
 <figure><img src="files/game/binder2.png" alt="Биндер, вторая страница"><figcaption><b>Биндер, вторая страница.</b> Задержание, Миранда, спецсредства.</figcaption></figure>
 </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>Подразделения</h2>
+<p class="lead">Кто за что отвечает в ГУ МВД РФ.</p>
+<div class="info">
+<div class="panel"><h3>ППС · патрульно-постовая служба</h3>
+<ul>
+<li>Патрулирование улиц, постов и маршрутов, доклады дежурному каждые 10–15 минут.</li>
+<li>Проверка документов, задержание, личный досмотр, доставление в отдел и КПЗ.</li>
+<li>Реакция на вызовы 02, бытовые конфликты, драки, общественный порядок.</li>
+<li>Первая помощь и охрана места происшествия до приезда профильных служб.</li>
+</ul></div>
+<div class="panel"><h3>ОМОН · отряд мобильный особого назначения</h3>
+<ul>
+<li>Оцепление и силовая поддержка при спецоперациях и массовых мероприятиях.</li>
+<li>Задержание вооружённых и особо опасных лиц, освобождение помещений.</li>
+<li>Щит, каска, бронежилет, палка ПР-73М, электрошокер — по основаниям.</li>
+<li>Работа группой: прикрытие, рубежи, связь на отдельном канале.</li>
+</ul></div>
+<div class="panel"><h3>УУР · уголовный розыск</h3>
+<ul>
+<li>Проверка по оперативным и розыскным учётам, ориентировки.</li>
+<li>Задержание по действующему розыску, доставление и проверка.</li>
+<li>Обыск и изъятие по постановлению, допрос по УПК.</li>
+<li>Передача материалов следователю по подследственности.</li>
+</ul></div>
+<div class="panel"><h3>УСБ · собственная безопасность</h3>
+<ul>
+<li>Проверка сотрудников по обращениям и служебным сигналам.</li>
+<li>Конфликт интересов, незаконное вознаграждение, превышение полномочий.</li>
+<li>Обыск кабинета, изъятие документов и носителей по описи.</li>
+<li>Передача материалов проверки в Следственный комитет.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="laws"><div class="wrap">
+<h2>Правовая база</h2>
+<p class="lead">Пять документов, на которые опирается служба.</p>
+<div class="tablewrap"><table><thead><tr><th>Документ</th><th>Что регулирует</th><th>Ключевые нормы</th></tr></thead><tbody>
+<tr><td>ФЗ №3 «О полиции»</td><td>Полномочия сотрудника МВД и ГИБДД</td><td>ст. 7 представление, ст. 8 видеофиксация, ст. 11 документы, ст. 14–16 доставление и досмотр, ст. 19 оцепление, ст. 28–34 сила и спецсредства</td></tr>
+<tr><td>КоАП</td><td>Административные правонарушения и штрафы</td><td>ст. 41 тишина, ст. 44 хулиганство, ст. 46 опьянение, ст. 57 отказ в документах, ст. 97 срок оплаты штрафа</td></tr>
+<tr><td>УК РФ</td><td>Преступления и уровень розыска</td><td>ст. 18 кража, грабёж, разбой; ст. 22 угон; ст. 27 вещества; ст. 12.1 оружие; ст. 29–31 должностные; ст. 41–42 нападение на сотрудника</td></tr>
+<tr><td>УПК РФ</td><td>Задержание и следственные действия</td><td>ст. 28 основания задержания (до 1 ч 30 мин), ст. 29 порядок и права, ст. 44 допрос (2 часа, перерыв 30 мин), ст. 46 обыск по постановлению</td></tr>
+<tr><td>ФЗ №68 «О территориях с ограниченным доступом»</td><td>Режимные и охраняемые территории</td><td>ст. 3.1 буферная зона 3 м и отгон на 5 м, ст. 3.2 вывод (не более 3 требований, интервал 10 секунд), ст. 9 зоны МВД и ГИБДД</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section id="service"><div class="wrap">
+<h2>Порядок службы</h2>
+<p class="lead">От заступления до сдачи смены.</p>
+<div class="grid2">
+<div class="panel"><h3>Смена</h3>
+<ol class="steps">
+<li><b>Заступление.</b> Форма по уставу, снаряжение проверено, доклад дежурному: позывной, место, готовность.</li>
+<li><b>Приём поста.</b> Осмотр территории, проверка рации, аптечки, жезла и журнала.</li>
+<li><b>Патруль.</b> Маршрут, доклады каждые 10–15 минут, реакция на вызовы.</li>
+<li><b>Действия.</b> Представление — основание — действие — фиксация на камеру.</li>
+<li><b>Сдача.</b> Рапорт об итогах, передача поста, запись в журнале.</li>
+</ol>
+</div>
+<div class="panel"><h3>Что всегда под рукой</h3>
+<ul>
+<li>Удостоверение — развёрнутым, в руки не отдавать.</li>
+<li>Боди-камера — включена на остановке, досмотре, задержании.</li>
+<li>Наручники БРС-2 — только при основании опасаться нападения или побега.</li>
+<li>Рация — доклад о каждом перемещении и происшествии.</li>
+<li>Биндер — алгоритмы на все типовые ситуации, 120 строк на портале.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Частые вопросы</h2>
+<div class="faq">
+<details><summary>Можно ли проверить документы просто так?</summary><p>Нет. Нужны основания: ориентировка, оформление происшествия, остановка транспорта или введённый режим — ФЗоП ст. 11.</p></details>
+<details><summary>Что делать, если гражданин отказывается показывать документы?</summary><p>Зафиксировать отказ на видео, оформить по ст. 57 КоАП (штраф 10 000) и доставить для установления личности.</p></details>
+<details><summary>Обязательна ли видеофиксация?</summary><p>Да. Остановка, досмотр, доставление, применение силы и ДТП — ФЗоП ст. 8. Без записи доказательства недопустимы.</p></details>
+<details><summary>Когда можно надеть наручники?</summary><p>При законном задержании, если есть основания опасаться нападения, побега или уничтожения доказательств — ФЗоП ст. 32 ч. 1. Боль причинять нельзя.</p></details>
+<details><summary>Сколько ждать защитника?</summary><p>Ответ по вызову — 3 минуты, прибытие — 5 минут с момента принятия вызова (УПК ст. 29 п. 4).</p></details>
+<details><summary>Гражданин отказался подписывать протокол — что делать?</summary><p>Внести запись об отказе, заверить своей подписью и, при необходимости, видео или двумя понятыми — УПК ст. 44 п. 7.</p></details>
+<details><summary>Сколько времени можно держать задержанного?</summary><p>До 1 часа 30 минут; продление до 3 часов — только по решению суда (УПК ст. 28).</p></details>
+<details><summary>Можно ли стрелять по машине, которая не остановилась?</summary><p>Только после трёх предупреждений в мегафон с интервалом 15 секунд и при угрозе жизни — ФЗоП ст. 25 ч. 6 и ст. 33. Розыск или бегство безоружного — не основание.</p></details>
+</div>
+</div></section>
+
+<section id="glossary"><div class="wrap">
+<h2>Глоссарий</h2>
+<div class="tablewrap"><table><thead><tr><th>Термин</th><th>Значение</th></tr></thead><tbody>
+<tr><td>ДЧ</td><td>дежурная часть, принимает доклады и распределяет наряды</td></tr>
+<tr><td>КПЗ</td><td>камера предварительного заключения</td></tr>
+<tr><td>ППС</td><td>патрульно-постовая служба</td></tr>
+<tr><td>ОМОН</td><td>отряд мобильный особого назначения</td></tr>
+<tr><td>УУР</td><td>управление уголовного розыска</td></tr>
+<tr><td>УСБ</td><td>управление собственной безопасности</td></tr>
+<tr><td>ОРМ</td><td>оперативно-розыскные мероприятия</td></tr>
+<tr><td>БРС-2</td><td>наручники оперативные</td></tr>
+<tr><td>ПР-73М</td><td>палка резиновая</td></tr>
+<tr><td>АИР-107</td><td>электрошоковое устройство</td></tr>
+<tr><td>ФЗоТТ</td><td>ФЗ №68 «О территориях с ограниченным доступом»</td></tr>
+<tr><td>ФЗоП</td><td>ФЗ №3 «О полиции»</td></tr>
+</tbody></table></div>
 </div></section>
 
 <section id="docs"><div class="wrap">
