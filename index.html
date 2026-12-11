@@ -118,6 +118,16 @@ video{width:100%;border-radius:12px;background:#000;border:1px solid var(--line)
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;padding:26px 0;margin-top:10px;background:rgba(8,13,19,.6)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
+.emblems{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}
+.emb{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.emb svg{width:110px;height:128px}
+.emb figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+.emb figcaption b{color:var(--gold2)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.gallery figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gallery img{display:block;width:100%;height:190px;object-fit:cover;filter:saturate(.9)}
+.gallery figcaption{padding:10px 12px;font-size:13px;color:var(--muted);line-height:1.4}
+.gallery figcaption b{color:var(--gold2);font-weight:600}
 .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#1f6b45;color:#fff;padding:12px 20px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;box-shadow:0 10px 30px rgba(0,0,0,.4);font-size:14px}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .empty{color:var(--muted);padding:26px;text-align:center;border:1px dashed var(--line);border-radius:14px}
@@ -150,7 +160,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></header>
 
 <nav><div class="wrap">
-<a href="#binds">Бинды</a><a href="#norms">Нормы</a><a href="#exam">Экзамен</a><a href="#video">Видео</a><a href="#docs">Документы</a>
+<a href="#binds">Бинды</a><a href="#norms">Нормы</a><a href="#exam">Экзамен</a><a href="#video">Видео</a><a href="#emblems">Символика</a><a href="#photos">Фото</a><a href="#game">Игра</a><a href="#docs">Документы</a>
 </div></nav>
 
 <section id="binds"><div class="wrap">
@@ -207,6 +217,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="meta"><span class="badge">30 слайдов</span><span class="badge">ФЗоП · КоАП · УК · УПК · ФЗоТТ</span></div></div>
 <div class="panel videocard"><h3>Практика · 2:02</h3><video controls preload="metadata" src="files/ЦПП_ППС_практика.mp4"></video>
 <div class="meta"><span class="badge">11 шагов</span><span class="badge">кадры из игры</span></div></div>
+</div>
+</div></section>
+
+<section id="emblems"><div class="wrap"><h2>Символика</h2><p class="lead">Учебные эмблемы подразделений — нарисованы для портала, не являются официальными знаками.</p><div class="emblems"><figure class="emb"><svg viewBox="0 0 120 140" role="img" aria-label="ГУ МВД РФ"><path d="M60 6l50 18v40c0 32-21 55-50 66C31 119 10 96 10 64V24z" fill="#111a25" stroke="#e6bc4b" stroke-width="3"/><path d="M60 22l33 12v27c0 21-13 36-33 45-20-9-33-24-33-45V34z" fill="#1c2a3a" stroke="#e6bc4b" stroke-width="1.4"/><text x="60" y="62" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="15" fill="#ffffff">ГУ МВД</text><text x="60" y="82" text-anchor="middle" font-family="Arial" font-size="9" fill="#f4e3b0">ГУ МВД РФ</text><text x="60" y="96" text-anchor="middle" font-family="Arial" font-size="7.5" fill="#d9e3ef">учебное</text></svg><figcaption><b>ГУ МВД РФ</b></figcaption></figure><figure class="emb"><svg viewBox="0 0 120 140" role="img" aria-label="ППС"><path d="M60 6l50 18v40c0 32-21 55-50 66C31 119 10 96 10 64V24z" fill="#111a25" stroke="#e6bc4b" stroke-width="3"/><path d="M60 22l33 12v27c0 21-13 36-33 45-20-9-33-24-33-45V34z" fill="#1f6b45" stroke="#e6bc4b" stroke-width="1.4"/><text x="60" y="62" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="15" fill="#ffffff">ППС</text><text x="60" y="82" text-anchor="middle" font-family="Arial" font-size="9" fill="#f4e3b0">ГУ МВД РФ</text><text x="60" y="96" text-anchor="middle" font-family="Arial" font-size="7.5" fill="#d9e3ef">учебное</text></svg><figcaption><b>ППС</b></figcaption></figure><figure class="emb"><svg viewBox="0 0 120 140" role="img" aria-label="ОМОН"><path d="M60 6l50 18v40c0 32-21 55-50 66C31 119 10 96 10 64V24z" fill="#111a25" stroke="#e6bc4b" stroke-width="3"/><path d="M60 22l33 12v27c0 21-13 36-33 45-20-9-33-24-33-45V34z" fill="#8f2f3b" stroke="#e6bc4b" stroke-width="1.4"/><text x="60" y="62" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="15" fill="#ffffff">ОМОН</text><text x="60" y="82" text-anchor="middle" font-family="Arial" font-size="9" fill="#f4e3b0">ГУ МВД РФ</text><text x="60" y="96" text-anchor="middle" font-family="Arial" font-size="7.5" fill="#d9e3ef">учебное</text></svg><figcaption><b>ОМОН</b></figcaption></figure><figure class="emb"><svg viewBox="0 0 120 140" role="img" aria-label="УУР"><path d="M60 6l50 18v40c0 32-21 55-50 66C31 119 10 96 10 64V24z" fill="#111a25" stroke="#e6bc4b" stroke-width="3"/><path d="M60 22l33 12v27c0 21-13 36-33 45-20-9-33-24-33-45V34z" fill="#23527f" stroke="#e6bc4b" stroke-width="1.4"/><text x="60" y="62" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="15" fill="#ffffff">УУР</text><text x="60" y="82" text-anchor="middle" font-family="Arial" font-size="9" fill="#f4e3b0">ГУ МВД РФ</text><text x="60" y="96" text-anchor="middle" font-family="Arial" font-size="7.5" fill="#d9e3ef">учебное</text></svg><figcaption><b>УУР</b></figcaption></figure><figure class="emb"><svg viewBox="0 0 120 140" role="img" aria-label="УСБ"><path d="M60 6l50 18v40c0 32-21 55-50 66C31 119 10 96 10 64V24z" fill="#111a25" stroke="#e6bc4b" stroke-width="3"/><path d="M60 22l33 12v27c0 21-13 36-33 45-20-9-33-24-33-45V34z" fill="#5a3f86" stroke="#e6bc4b" stroke-width="1.4"/><text x="60" y="62" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="15" fill="#ffffff">УСБ</text><text x="60" y="82" text-anchor="middle" font-family="Arial" font-size="9" fill="#f4e3b0">ГУ МВД РФ</text><text x="60" y="96" text-anchor="middle" font-family="Arial" font-size="7.5" fill="#d9e3ef">учебное</text></svg><figcaption><b>УСБ</b></figcaption></figure></div></div></section>
+
+<section id="photos"><div class="wrap">
+<h2>Фотографии</h2>
+<p class="lead">Нейтральные кадры по теме службы. Источник: pxhere.com, лицензия CC0.</p>
+<div class="gallery">
+<figure><img src="files/photos/handcuffs1.jpg" alt="Наручники"><figcaption><b>Наручники.</b> ФЗоП ст. 32 ч. 1 — при задержании, если есть основания опасаться нападения или побега.</figcaption></figure>
+<figure><img src="files/photos/handcuffs2.jpg" alt="Наручники"><figcaption><b>Наручники крупно.</b> Не причинять неоправданной боли, снимать сразу после контроля.</figcaption></figure>
+<figure><img src="files/photos/radio.jpg" alt="Рация"><figcaption><b>Радиостанция.</b> Доклад дежурному: позывной, место, обстановка.</figcaption></figure>
+<figure><img src="files/photos/notebook.jpg" alt="Планшет и ручка"><figcaption><b>Протокол.</b> ФЗоП ст. 21 — данные, статья, объяснения, подпись, копия.</figcaption></figure>
+<figure><img src="files/photos/road.jpg" alt="Дорога"><figcaption><b>Патрулирование.</b> Маршрут, доклады каждые 10–15 минут.</figcaption></figure>
+<figure><img src="files/photos/beacon.jpg" alt="Спецсигнал"><figcaption><b>Спецсигнал.</b> Маячок и сирена — ФЗоП ст. 25 ч. 2, только по службе.</figcaption></figure>
+<figure><img src="files/photos/suv.jpg" alt="Служебный внедорожник"><figcaption><b>Служебный внедорожник.</b> Патруль, доставление, перевозка наряда.</figcaption></figure>
+<figure><img src="files/photos/jeep.jpg" alt="Патрульный автомобиль"><figcaption><b>Патрульный автомобиль.</b> Осмотр перед выездом, доклад о выезде.</figcaption></figure>
+</div>
+</div></section>
+
+<section id="game"><div class="wrap">
+<h2>Игра Live Russia</h2>
+<p class="lead">Как это выглядит в игре: кабинет ППС, биндер и выбор бинда.</p>
+<div class="gallery">
+<figure><img src="files/game/scene.png" alt="Кабинет ППС"><figcaption><b>Кабинет ППС.</b> Сбор, инструктаж, доклад о заступлении.</figcaption></figure>
+<figure><img src="files/game/binder.png" alt="Биндер"><figcaption><b>Биндер.</b> Плитки с готовыми алгоритмами, поиск по названию.</figcaption></figure>
+<figure><img src="files/game/bind_open.png" alt="Выбор бинда"><figcaption><b>Выбор бинда.</b> Долгое нажатие открывает текст — можно править.</figcaption></figure>
+<figure><img src="files/game/binder2.png" alt="Биндер, вторая страница"><figcaption><b>Биндер, вторая страница.</b> Задержание, Миранда, спецсредства.</figcaption></figure>
 </div>
 </div></section>
 
